@@ -5,9 +5,10 @@
 
 GROUP MEMBERS
 -------------
-1. Name: [Member 1 Muhammad Shahzaib ] — Group Leader    Reg ID: [Member 1 2501808]
-2. Name: [Member 2 Abdul Haseeb]                   Reg ID: [Member 2 2504496]
-3. Name: [Member 3 Iqra Malik]                   Reg ID: [Member 3 2501785================================================================================
+1. Name: Muhammad Shahzaib - Group Leader   Reg ID: 2501808
+2. Name: Abdul Haseeb                       Reg ID: 2504496
+3. Name: Iqra Malik                         Reg ID: 2501785
+================================================================================
 TEAM MEMBERS & BALANCED WORK DISTRIBUTION
 ================================================================================
 Course : CS 216L - Data Structures and Algorithms Lab
